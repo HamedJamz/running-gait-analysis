@@ -76,8 +76,9 @@ Calibrated anatomical systems technique (CAST):
 * **Marker only (alternative).** IC is the first frame in which any foot marker is within
   5 mm of its own ground level (2nd percentile of its height in the trial). TO is the first
   frame after the forefoot has been loaded in which both metatarsal markers are > 10 mm above
-  their ground level. Thresholds were tuned on a few trials and then validated on all
-  7 168 contacts (see `results/VALIDATION.md`).
+  their ground level. The thresholds were tuned on a few trials of this dataset. The comparison
+  with the force plate covers all 7 168 matched contacts, including the tuning trials, so it is not an
+  independent test. Which trials were used for tuning was not recorded.
 
 ## 5. Metrics [`rungait/metrics.py`]
 
@@ -105,7 +106,10 @@ pelvis at contact ("overstride").
 
 1. Sagittal hip, knee and ankle angle curves against the Visual3D-processed curves
    published with the dataset (RMSE, offset, Pearson r).
-2. Marker-only vs force-plate events (bias, SD, 95 % limits of agreement).
+2. Marker-only vs force-plate events (bias, SD, 95 % limits of agreement; between- and within-runner
+   parts in `results/event_agreement.csv`). Each force-plate contact is matched to the nearest marker
+   event of the same foot within 100 ms. Additional marker events without a force-plate contact are not
+   counted, so the false-positive rate is unknown.
 3. Peak vertical GRF against the published processed GRF.
 4. Foot-strike classification against the strike pattern in the participant metadata.
 5. Force plausibility: mean vertical GRF over the trial must equal body weight.
