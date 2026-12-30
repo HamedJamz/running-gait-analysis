@@ -1,6 +1,6 @@
 # Running gait analysis from 3D motion capture and force data
 
-An additional technical project outside my Earth observation work. It applies methods I know from geodesy
+An additional technical project outside my Earth observation work. It applies methods also used in geodesy
 (least-squares rigid-body transformation, filtering, residual-based quality control) to a public dataset
 of 28 runners at three speeds (84 trials).
 
