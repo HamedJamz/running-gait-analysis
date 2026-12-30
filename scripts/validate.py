@@ -1,4 +1,4 @@
-"""Validation of the pipeline against independent references.
+"""Comparison of the pipeline with published results and the force plate.
 
 1. Joint angles vs. the Visual3D-processed curves published with the dataset
    (RBDS###processed.txt): RMSE, mean offset, Pearson r per curve.
@@ -157,8 +157,9 @@ def main():
         panel_label(ax, "ab"[k], x=-0.28)
     save(fig, FIG / "fig_validation_events")
     one_frame = 1000 / 150
-    lines += ["", f"For reference, one marker frame is {one_frame:.1f} ms. The marker-only method "
-              "can be used when no force plate is available (e.g. overground or field testing).", ""]
+    lines += ["", f"For reference, one marker frame is {one_frame:.1f} ms. The thresholds of the "
+              "marker-only method were tuned on a few trials of the same dataset, so this is not an "
+              "independent test. RMSE and differences between runners: `event_agreement.csv`.", ""]
 
     # 3. GRF -----------------------------------------------------------------------
     gv = grf_validation(results, info)

@@ -23,7 +23,7 @@ Waveform shapes agree closely (high r). Remaining offsets come from different se
 | Initial contact | -7.4 | 9.8 | -26.6 to +11.8 |
 | Toe-off | +0.2 | 7.3 | -14.0 to +14.5 |
 
-For reference, one marker frame is 6.7 ms. The marker-only method can be used when no force plate is available (e.g. overground or field testing).
+For reference, one marker frame is 6.7 ms. The thresholds of the marker-only method were tuned on a few trials of the same dataset, so this is not an independent test. RMSE and differences between runners: `event_agreement.csv`.
 
 ## 3. Peak vertical ground reaction force vs. published processed data
 

@@ -1,6 +1,6 @@
 """Gait event detection: initial contact (IC) and toe-off (TO).
 
-Two independent methods are implemented so they can validate each other:
+Two methods with different input signals are implemented:
 
 * ``force_events``   - gold standard on an instrumented treadmill: threshold on the
                         vertical ground reaction force. Both feet load the same plate,
@@ -103,7 +103,8 @@ def _finalise(ev: pd.DataFrame, marker_rate: float) -> pd.DataFrame:
 def match_events(ref: pd.DataFrame, test: pd.DataFrame, tol: float = 0.1) -> pd.DataFrame:
     """Pair each reference contact with the nearest test contact of the same side.
 
-    Returns IC and TO differences (test - reference) in milliseconds.
+    Returns IC and TO differences (test - reference) in milliseconds. Test contacts without a
+    reference partner are ignored, so this does not measure false positives.
     """
     out = []
     for _, r in ref.iterrows():
