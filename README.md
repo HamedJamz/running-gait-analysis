@@ -97,9 +97,6 @@ scorer for the KOOS knee questionnaire (`examples/koos_demo.py`, synthetic data)
 | C3D reading | `ezc3d` |
 | Pipeline, quality control, comparisons, reports | this project |
 
-The December 2026 revision (event agreement, tests and documentation) was made with the help of an AI
-assistant (Claude, Anthropic).
-
 Code: MIT.
 
 Hamed Jamalzehi, Graduate Student, Geodesy and Geoinformation Science, TU Berlin
